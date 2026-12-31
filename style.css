@@ -353,8 +353,8 @@ p a:hover{
 }
 .photo-ring{
     position: relative;
-    width: 32rem;
-    height: 32rem;
+    width: 30rem;
+    aspect-ratio: 2 / 3;
     border-radius: 3rem;
     padding: .4rem;
     background: var(--gradient);
@@ -1197,7 +1197,6 @@ p a:hover{
     }
     .photo-ring{
         width: 24rem;
-        height: 24rem;
     }
     .hero-text h1{
         font-size: 4.6rem;
