@@ -766,6 +766,14 @@ p a:hover{
     border-color: var(--accent);
     box-shadow: 0 1.6rem 3.2rem rgba(0,0,0,.35);
 }
+.freelance-shot{
+    position: relative;
+}
+.freelance-shot-dark{
+    position: absolute;
+    inset: 0;
+    clip-path: polygon(55.5% 0, 100% 0, 100% 100%, 48.5% 100%);
+}
 .freelance-shot img{
     display: block;
     width: 100%;
