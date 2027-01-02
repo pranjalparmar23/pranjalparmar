@@ -749,6 +749,45 @@ p a:hover{
     border-color: transparent;
 }
 
+/* ---------- freelance ---------- */
+.freelance-card{
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 3rem;
+    padding: 2.4rem;
+    background: var(--surface);
+    border: .1rem solid var(--border-color);
+    border-radius: 1.4rem;
+    cursor: pointer;
+    transition: .3s;
+}
+.freelance-card:hover{
+    border-color: var(--accent);
+    box-shadow: 0 1.6rem 3.2rem rgba(0,0,0,.35);
+}
+.freelance-shot img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: .8rem;
+}
+.freelance-card .btn i{
+    margin-right: .6rem;
+}
+.freelance-body h4{
+    font-size: 2.1rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+}
+.freelance-body > p{
+    font-size: 1.45rem;
+    margin-bottom: 2rem;
+}
+@media screen and (max-width: 992px){
+    .freelance-card{ grid-template-columns: 1fr; }
+}
+
 /* ---------- publications ---------- */
 .publication-card{
     display: flex;
@@ -1140,6 +1179,12 @@ p a:hover{
     .hero-inner{ gap: 3rem; }
 }
 
+@media screen and (min-width: 769px) and (max-width: 1100px){
+    .navbar-inner{ padding: 0 2rem; gap: 1.2rem; }
+    .nav-links{ gap: 1.4rem; }
+    .nav-link{ font-size: 1.25rem; }
+    .nav-cta{ padding: .8rem 1.4rem; }
+}
 @media screen and (max-width: 992px){
     .hero-inner{
         flex-direction: column-reverse;
